@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client';
 import './index.css';
 import App from './App.jsx';
 import NavigationBar from './components/NavigationBar.jsx';
+import Footer from './components/Footer.jsx';
 import "remixicon/fonts/remixicon.css"
 
 createRoot(document.getElementById('root')).render(
@@ -10,6 +11,7 @@ createRoot(document.getElementById('root')).render(
     <div className="container mx-auto px-4">
       <NavigationBar />
       <App />
+      <Footer />
     </div>
   </StrictMode>,
 )
