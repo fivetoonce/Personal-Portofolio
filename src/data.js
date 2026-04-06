@@ -8,15 +8,29 @@ export default Image;
 
 import Tools1 from "/assets/tools/vscode.png";
 import Tools2 from "/assets/tools/reactjs.png";
-import Tools3 from "/assets/tools/nextjs.png";
+import Tools3 from "/assets/tools/laravel.png";
 import Tools4 from "/assets/tools/tailwind.png";
-import Tools5 from "/assets/tools/bootstrap.png";
+import Tools5 from "/assets/tools/php.png";
 import Tools6 from "/assets/tools/js.png";
 import Tools7 from "/assets/tools/nodejs.png";
 import Tools8 from "/assets/tools/github.png";
-import Tools9 from "/assets/tools/ai.png";
-import Tools10 from "/assets/tools/canva.png";
-import Tools11 from "/assets/tools/figma.png";
+import Tools9 from "/assets/tools/python.png";
+import Tools10 from "/assets/tools/colab.webp";
+import Tools11 from "/assets/tools/looker.png";
+import Tools12 from "/assets/tools/antigravity.png";
+
+export const listDevTools = [
+  {
+    id: 1,
+    gambar: Tools6,
+    nama: "JavaScript",
+  },
+  {
+    id: 2,
+    gambar: Tools8,
+    nama: "Github"
+  }
+]
 
 export const listTools = [
   {
@@ -36,7 +50,7 @@ export const listTools = [
   {
     id: 3,
     gambar: Tools3,
-    nama: "Next JS",
+    nama: "Laravel",
     ket: "Framework",
     dad: "300",
   },
@@ -50,8 +64,8 @@ export const listTools = [
   {
     id: 5,
     gambar: Tools5,
-    nama: "Bootstrap",
-    ket: "Framework",
+    nama: "PHP",
+    ket: "Language",
     dad: "500",
   },
   {
@@ -78,24 +92,31 @@ export const listTools = [
   {
     id: 9,
     gambar: Tools9,
-    nama: "Adobe Illustrator",
-    ket: "Design App",
+    nama: "Python",
+    ket: "Language",
     dad: "900",
   },
   {
     id: 10,
     gambar: Tools10,
-    nama: "Canva",
-    ket: "Design App",
+    nama: "Colab",
+    ket: "Code Editor",
     dad: "1000",
   },
   {
     id: 11,
     gambar: Tools11,
-    nama: "Figma",
-    ket: "Design App",
+    nama: "Looker",
+    ket: "Data App",
     dad: "1100",
   },
+  {
+    id: 12,
+    gambar: Tools12,
+    nama: "Antigravity",
+    ket: "Code Editor",
+    dad: "1200",
+  }
 ];
 
 import Proyek1 from "/assets/proyek/proyek1.webp";
@@ -109,7 +130,7 @@ export const listProyek = [
   {
     id: 1,
     gambar: Proyek1,
-    nama: "Website Sekolah",
+    nama: "Company Profile Website",
     desk: "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quis, laborum!",
     tools: ["HTML", "CSS", "Javascript", "AOS"],
     dad: "200",
@@ -117,41 +138,17 @@ export const listProyek = [
   {
     id: 2,
     gambar: Proyek2,
-    nama: "Company Profile",
+    nama: "Finance Tracker",
     desk: "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quis, laborum!",
-    tools: ["HTML", "CSS", "Javascript", "AOS", "Swiper", "Lightbox Gallery"],
+    tools: ["Laravel", "ReactJS"],
     dad: "300",
   },
   {
     id: 3,
     gambar: Proyek3,
-    nama: "Web Pernikahan 2.0",
+    nama: "Portofolio Website",
     desk: "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quis, laborum!",
     tools: ["Vite", "ReactJS", "TailwindCSS", "AOS"],
     dad: "400",
-  },
-  {
-    id: 4,
-    gambar: Proyek4,
-    nama: "Website Course",
-    desk: "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quis, laborum!",
-    tools: ["Vite", "ReactJS", "Bootstrap", "AOS"],
-    dad: "500",
-  },
-  {
-    id: 5,
-    gambar: Proyek5,
-    nama: "Web Portfolio",
-    desk: "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quis, laborum!",
-    tools: ["HTML", "CSS", "Javascript", "Bootsrap"],
-    dad: "600",
-  },
-  {
-    id: 6,
-    gambar: Proyek6,
-    nama: "Company Profile 2.0",
-    desk: "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quis, laborum!",
-    tools: ["NextJS", "TailwindCSS", "Framermotion"],
-    dad: "700",
   },
 ];

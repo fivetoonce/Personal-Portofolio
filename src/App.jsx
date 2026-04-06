@@ -1,123 +1,138 @@
 import DataImage from "./data";
 import { listTools, listProyek } from "./data";
+import { Routes, Route } from "react-router-dom";
+import AboutSlider from "./components/AboutSlider";
+import TypedRoles from "./components/TypedRoles";
 
 function App() {
   return (
-    <>
+    <div className="min-h-screen relative overflow-x-hidden px-6 lg:px-24">
+      {/* Background Decorative Elements */}
+      <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-secondary/10 rounded-full blur-[120px] -z-10 animate-pulse"></div>
+      <div className="absolute top-[20%] -left-[100px] w-[400px] h-[400px] bg-secondary/10 rounded-full blur-[100px] -z-10"></div>
+      <div className="absolute bottom-0 right-[10%] w-[600px] h-[600px] bg-secondary/10 rounded-full blur-[150px] -z-10"></div>
+
       {/*Hero Section*/}
-      <div className="hero grid md:grid-cols-2 items-center pt-10 xl:gap-0 gap-6 grid-cols-1">
-        <div>
-          <div className="flex items-center gap-3 mb-6 bg-zinc-800 w-fit p-4 rounded-2xl">
-            <img src={DataImage.HeroImage} alt="Hero Image" className="w-10 rounded-md" />
-            <p>
-              <i className="ri-double-quotes-l"></i>
-              The beginning of one thing can be the rest of everything.
-              <i className="ri-double-quotes-r"></i>
-            </p>
+      <div className="hero flex flex-col-reverse md:flex-row items-center justify-between pt-16 md:pt-32 gap-12" id="hero">
+        <div className="flex-1 text-center md:text-left">
+          <div className="inline-flex items-center gap-2 mb-8 bg-zinc-800/50 backdrop-blur-md px-4 py-2 rounded-full border border-zinc-700/50 hover:border-primary/50 transition-colors group">
+            <span className="relative flex h-3 w-3">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-3 w-3 bg-primary"></span>
+            </span>
+            <p className="text-sm font-medium text-zinc-300">Available for new opportunities</p>
           </div>
-          <h1 className="text-5xl/tight font-bold mb-6">Hello, I am Aura Yasmin Ariyanto</h1>
-          <p className="text-base/loose mb-6 opacity-70">Saya memiliki ketertarikan dalam bidang Data dan Pemrograman. Saat ini saya sedang belajar membuat website portofolio menggunakan ReactJS dan TailwindCSS.</p>
-          <div className="flex items-center gap-4">
-            <a href="#" className="bg-violet-500 p-4 rounded-2xl hover:bg-violet-400">Resume <i className="ri-download-cloud-fill"></i></a>
-            <a href="#" className="bg-zinc-700 p-4 rounded-2xl hover:bg-zinc-400">Latest Projects</a>
+
+          <h1 className="text-5xl md:text-7xl font-bold mb-6 tracking-tight">
+            Hello There, <br />
+            I'm <span className="text-primary italic">Aura</span> ;)
+          </h1>
+
+          <TypedRoles />
+
+          <p className="text-lg md:text-xl mb-10 max-w-xl leading-relaxed">
+            My passion for <span className="font-semibold">data analysis</span> laid the foundation for my journey into <span className="font-semibold">software development</span>.
+            Check out my work below.
+          </p>
+
+          <div className="flex flex-col sm:flex-row items-center gap-4 justify-center md:justify-start">
+            <a href="#" className="w-full sm:w-auto bg-primary text-white px-8 py-4 rounded-2xl font-bold hover:opacity-90 hover:scale-105 transition-all shadow-lg shadow-primary/20 active:scale-95">
+              Get Resume <i className="ri-download-cloud-fill ml-2"></i>
+            </a>
+            <a href="#projects" className="w-full sm:w-auto bg-zinc-800/80 backdrop-blur-md border border-zinc-700 px-8 py-4 rounded-2xl font-bold text-white hover:bg-zinc-700 transition-all active:scale-95">
+              View Projects
+            </a>
           </div>
         </div>
-        <img src={DataImage.HeroImage} alt="Hero Image" className="w-[500px] md:ml-auto" />
+
+        <div className="relative group">
+          <div className="absolute -inset-4 bg-gradient-to-tr from-primary to-secondary/30 rounded-full blur-2xl opacity-20 group-hover:opacity-40 transition duration-1000"></div>
+          <div className="relative animate-float">
+            <img src={DataImage.HeroImage} alt="Hero Image" className="w-[300px] md:w-[450px] xl:w-[500px] drop-shadow-2xl" />
+          </div>
+        </div>
       </div>
 
       {/*About Section*/}
-      <div className="about mt-32 py-10">
-        <div className="xl:w-2/3 lg:w-3/4 w-full mx-auto p-7 bg-zinc-800 rounded-lg">
-          <img src={DataImage.HeroImage} alt="Image" className="w-12 rounded-md mb-10 sm:hidden" />
-          <p className="text-base/loose mb-10">
-            Hi, perkenalkan saya Aura
-          </p>
-          <div className="flex items-center justify-between">
-            <img src={DataImage.HeroImage} alt="Image" className="w-12 rounded-md sm:block hidden" />
-            <div className="flex items-center gap-6">
-              <div>
-                <h1 className="text-4xl mb-1">3</h1>
-                <p>Education</p>
-              </div>
-              <div>
-                <h1 className="text-4xl mb-1">45 <span className="text-violet-500">+</span></h1>
-                <p>Project Completed</p>
-              </div>
-              <div>
-                <h1 className="text-4xl mb-1">1 <span className="text-violet-500">+</span></h1>
-                <p>Years Experience</p>
-              </div>
-            </div>
-          </div>
+      <div className="about mt-48 py-20" id="about">
+        <div className="flex flex-col items-center mb-10 text-center">
+          <h2 className="text-4xl md:text-5xl font-bold mb-4">About Me</h2>
+          <div className="h-1.5 w-20 bg-primary rounded-full"></div>
         </div>
-        <div className="tools mt-32 ">
-          <h1 className="text-4xl/snug font-bold mb-4">Tools</h1>
-          <p className="xl:w-2/5 lg:w-2/4 md:w-2/3 sm:w-3/4 w-full text-base/loose mb-6 opacity-50">Berikut ini adalah beberapa tools yang biasa saya pakai untuk mengolah data dan membuat website.</p>
-          <div className="tools-box mt-14 grid lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-4">
-            {listTools.map((item) => (
-              <div className="flex items-center gap-2 p-3 border border-zinc-600 rounded-md hover:bg-zinc-800 group" key={item.id}>
-                <img src={item.gambar} alt="Tools Image" className="w-14 bg-zinc-800 p-1 group:hover:bg-zinc-900" />
-                <div>
-                  <h4 className="font-bold">{item.nama}</h4>
-                  <p className="opacity-50">{item.ket}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
+        <AboutSlider />
       </div>
 
       {/*Projects Section*/}
-      <div className="projects mt-32 py-10">
-        <h1 className="text-center text-4xl font-bold mb-2">Projects</h1>
-        <p className="text-base/loose text-center mb-6 opacity-50">Berikut ini adalah beberapa project yang saya buat.</p>
-        <div className="projects-box mt-14 grid lg:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-4">
+      <div className="projects mt-48 py-20" id="projects">
+        <div className="flex flex-col items-center mb-10 text-center">
+          <h2 className="text-4xl md:text-5xl font-bold mb-4">Latest Projects</h2>
+          <div className="h-1.5 w-20 bg-primary rounded-full mb-6"></div>
+          <p className="text-zinc-700 max-w-lg">Feel free to check out my latest projects.</p>
+        </div>
+
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {listProyek.map((item) => (
-            <div key={item.id} className="p-4 bg-zinc-800 rounded-md">
-              <img src={item.gambar} alt="Project Image" />
-              <div>
-                <h1 className="text-2xl font-bold my-4">{item.nama}</h1>
-                <p className="text-base/loose mb-4">{item.desk}</p>
-                <div className="flex flex-wrap gap-2">
-                  {item.tools.map((tool, index) => (
-                    <p className="py-1 px-3 border border-zinc-500 rounded-md font-semibold" key={index}>{tool}</p>
-                  ))}
-                </div>
-                <div className="mt-8 text-center">
-                  <a href="#" className="bg-violet-500 p-3 rounded-lg block border border-zinc-600 hover:bg-violet-400">View Project</a>
-                </div>
+            <div key={item.id} className="group relative glass-card p-4 hover:translate-y-[-8px] transition-all duration-500">
+              <div className="relative overflow-hidden rounded-2xl mb-6 aspect-video">
+                <img src={item.gambar} alt={item.nama} className="w-full h-full object-cover group-hover:scale-110 transition-duration-700" />
               </div>
+
+              <h3 className="text-2xl font-bold mb-3 group-hover:text-primary transition-colors uppercase tracking-tight">{item.nama}</h3>
+              <p className="text-zinc-900 text-sm mb-6 line-clamp-3 leading-relaxed">{item.desk}</p>
+
+              <div className="flex flex-wrap gap-2 mb-8">
+                {item.tools.map((tool, index) => (
+                  <span className="text-[10px] uppercase tracking-widest font-bold py-1 px-3 bg-zinc-800/80 rounded-full border border-zinc-700 text-zinc-300" key={index}>
+                    {tool}
+                  </span>
+                ))}
+              </div>
+
+              <a href="#" className="inline-flex items- center justify-center w-full bg-zinc-900 hover:bg-primary text-white py-3 rounded-xl border border-primary/20 transition-all font-bold">
+                Check Project
+              </a>
             </div>
           ))}
         </div>
       </div>
 
       {/*Contact Section*/}
-      <div className="contact mt-32 sm:p-10 p-0">
-        <h1 className="text-4xl font-bold mb-2 text-center">Contact</h1>
-        <p className="text-base/loose mb-10 opacity-50 text-center">Let's connect with me.</p>
-        <form action="https://formsubmit.co/auraaa.yasminn@gmail.com" method="POST" className="bg-zinc-800 p-10 sm:w-fit w-full mx-auto rounded-md" autoComplete="off">
-          <div className="flex flex-col gap-6">
-            <div className="flex flex-col gap-2">
-              <label className="font-semibold">Name</label>
-              <input type="text" name="name" placeholder="Input your name" className="border-zinc-200 p-2 rounded-md" required />
+      <div className="contact mt-48 mb-32" id="contact">
+        <div className="flex flex-col items-center mb-10 text-center">
+          <h2 className="text-4xl md:text-5xl text-center font-bold mb-4">Contact</h2>
+          <div className="h-1.5 w-20 bg-primary rounded-full mb-6"></div>
+        </div>
+        <div className="glass-card p-8 md:p-16 max-w-4xl mx-auto overflow-hidden relative">
+          <div className="absolute top-0 right-0 w-64 h-64 bg-primary/10 rounded-full blur-3xl -mr-32 -mt-32"></div>
+
+          <div className="relative z-10 flex flex-col md:flex-row gap-12">
+            <div className="md:w-1/2">
+              <h2 className="text-4xl font-bold mb-4">Let's <span className="text-gradient">Connect.</span></h2>
+              <p className="mb-8 max-w-sm">Siap untuk berkolaborasi atau sekadar menyapa? Langsung saja hubungi saya melalui form ini.</p>
+
+              <div className="flex flex-col gap-4">
+                <div className="flex items-center gap-4 p-4 rounded-2xl bg-zinc-800/30 border border-zinc-700/50">
+                  <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                    <i className="ri-mail-line"></i>
+                  </div>
+                  <span className="text-sm font-medium">auraaa.yasminn@gmail.com</span>
+                </div>
+              </div>
             </div>
-            <div className="flex flex-col gap-2">
-              <label className="font-semibold">Email</label>
-              <input type="email" name="email" placeholder="Input your email" className="border-zinc-200 p-2 rounded-md" required />
-            </div>
-            <div className="flex flex-col gap-2">
-              <label htmlFor="message" className="font-semibold">Message</label>
-              <textarea name="message" id="message" cols={50} rows={7} placeholder="Input your message" className="border-zinc-200 p-2 rounded-md" required ></textarea>
-            </div>
-            <div className="text-center">
-              <button type="submit" className="bg-violet-500 p-3 rounded-lg w-full cursor-pointer border border-zinc-600 hover:bg-violet-400">Send Message</button>
-            </div>
+
+            <form action="https://formsubmit.co/auraaa.yasminn@gmail.com" method="POST" className="md:w-1/2 flex flex-col gap-4" autoComplete="off">
+              <input type="text" name="name" placeholder="Name" className="bg-zinc-950/50 border border-zinc-800 p-4 rounded-xl focus:outline-none focus:border-primary transition-colors" required />
+              <input type="email" name="email" placeholder="Email" className="bg-zinc-950/50 border border-zinc-800 p-4 rounded-xl focus:outline-none focus:border-primary transition-colors" required />
+              <textarea name="message" rows={4} placeholder="Your Message" className="bg-zinc-950/50 border border-zinc-800 p-4 rounded-xl focus:outline-none focus:border-primary resize-none transition-colors" required ></textarea>
+              <button type="submit" className="bg-zinc-900 text-white p-4 rounded-xl font-bold hover:opacity-90 transition-all shadow-lg shadow-primary/20 active:scale-95">
+                Send Message
+              </button>
+            </form>
           </div>
-        </form>
+        </div>
       </div>
-    </>
-  )
+    </div>
+  );
 }
 
 export default App;
